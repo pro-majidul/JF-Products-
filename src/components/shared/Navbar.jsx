@@ -1,5 +1,6 @@
 import Image from "next/image";
 import React from "react";
+import { CiSearch } from "react-icons/ci";
 import { LuUserRound } from "react-icons/lu";
 
 const Navbar = () => {
@@ -12,14 +13,13 @@ const Navbar = () => {
           <li className="hover:text-[#b0dd1d] cursor-pointer">Blogs </li>
           <li className="hover:text-[#b0dd1d] cursor-pointer">Contact </li>
         </ul>
-        <div className="flex items-center justify-between space-x-10 text-[rgba(26, 26, 26, 1)] hover:text-[#b0dd1d] text-lg font-medium">
-          <p className="flex items-center gap-2 ">
+        <div className="flex items-center justify-between space-x-10 text-[rgba(26, 26, 26, 1)]  text-lg font-medium">
+          <p className="flex items-center gap-2 hover:text-[#b0dd1d]">
             <span>Login</span>
-            <LuUserRound />
-
+            <LuUserRound size={24} />
           </p>
-          <p>
-            <Image src="./navbar/search.svg" height={20} width={20}></Image>
+          <p className="hover:text-[#b0dd1d]">
+            <CiSearch size={24} />
           </p>
           <p>
             <Image src="./navbar/cart.svg" height={30} width={30}></Image>
