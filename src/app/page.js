@@ -1,7 +1,8 @@
 export default function Home() {
   return (
-    <>
-      <p>Hello world</p>
-    </>
+    <section>
+      {/* Banner Section */}
+      <div className="w-full max-w-7xl  mx-auto">hello bangladesh</div>
+    </section>
   );
 }
